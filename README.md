@@ -4,8 +4,8 @@ Convert a file to an ascii string that may be pasted into C
 source code to use the bytes of the file as a `uint32_t` array.
 
 ```shell
-$ cc -o file-to-array file_to_array.c
-$ ./file_to_array file_to_array.c
+$ cc -o file-to-array file-to-array.c
+$ ./file-to-array file-to-array.c
 size_t file_bytes = 1691;
 uint32_t file_contents[423] = {
     0x636e6923, 0x6564756c, 0x73613c20, 0x74726573, 0x0a3e682e, 0x636e6923,
